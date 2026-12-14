@@ -114,6 +114,3 @@ class Main_page_store:
 
         total = self.driver.find_element(*self.TOTAL_LABEL)
         return total.text
-
-
-
