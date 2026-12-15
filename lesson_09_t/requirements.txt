@@ -1,0 +1,3 @@
+pytest>=8
+SQLAlchemy>=2.0
+psycopg-binary>=2.9
