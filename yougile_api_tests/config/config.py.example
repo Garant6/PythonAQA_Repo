@@ -1,0 +1,21 @@
+"""Шаблон конфигурации API-тестов YouGile.
+
+Скопируйте в config/config.py и заполните своими значениями.
+config/config.py в .gitignore — в репозиторий не попадает.
+
+token: X-YouGile-Token из DevTools после входа
+  (F12 → Network → Fetch/XHR → любой запрос к /api-v2 → Headers →
+   Request Headers → строка X-YouGile-Token). Не email/password.
+board_id / column_id / column_id2: из DevTools (тела POST /tasks
+  и PUT /tasks/{id} при создании и переносе задачи).
+"""
+from __future__ import annotations
+
+CONFIG: dict[str, str] = {
+    "base_url": "https://ru.yougile.com/api-v2",
+    "token": "",                       # ← вставьте X-YouGile-Token из DevTools
+    "board_id": "",
+    "column_id": "",
+    "column_id2": "",
+    "invalid_token": "invalid_12345",
+}
